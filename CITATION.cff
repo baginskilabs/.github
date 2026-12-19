@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+title: Baginski Labs
+message: "If you use this software, please cite it as follows."
+type: software
+authors:
+  - given-names: Eduardo
+    family-names: Baginski Costa
+    email: baginskicosta@gmail.com
+    orcid: "https://orcid.org/0009-0004-8118-7168"
+    website: "https://baginskilabs.com/"
+repository-code: "https://github.com/baginskilabs/.github"
+url: "https://github.com/baginskilabs/"
+license: MIT
